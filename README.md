@@ -107,9 +107,9 @@ Training curves are written to `results/`.
 
 ## Notes & limitations
 
-- Character-level vocabularies keep the tokeniser trivial (and the whole
-  story honest); subword tokenisation would scale better but adds machinery
-  unrelated to the transformer itself.
+- Character-level vocabularies keep the tokeniser trivial; subword
+  tokenisation would scale better but adds machinery unrelated to the
+  transformer itself.
 - The translator's domain is the phrasebook above — it is a demonstration of
   attention-based transduction, not a general MT system.
 - Residual errors are mostly rare compound numbers at the dataset's tail
